@@ -1,6 +1,6 @@
 {
     "name": "noneo/sdk-lemlist",
-    "description": "SDK pour l'accès à l'API lemlist",
+    "description": "SDK PHP pour l'API lemlist v2 : campagnes, leads, contacts, boîte de réception et webhooks.",
     "type": "library",
     "license": "MIT",
     "autoload": {

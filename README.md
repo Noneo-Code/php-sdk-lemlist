@@ -1,7 +1,14 @@
 # noneo/sdk-lemlist
 
-SDK PHP pour l'API [lemlist](https://developer.lemlist.com/) : les 246
-opérations non dépréciées de la spec OpenAPI, réparties en 33 ressources.
+SDK PHP pour l'API [lemlist](https://developer.lemlist.com/) v2 : campagnes,
+leads, contacts, boîte de réception et webhooks — les 246 opérations non
+dépréciées de la spec OpenAPI, réparties en 33 ressources.
+
+> [!IMPORTANT]
+> Le dépôt d'origine vit sur
+> **<https://gitlab.noneo.fr/noneo/php-packages/php-sdk-lemlist>**. Le dépôt
+> GitHub n'en est qu'un **miroir en lecture seule** : issues et merge requests
+> se font sur le GitLab.
 
 Le paquet est **agnostique de tout framework** : il ne dépend ni de Symfony, ni
 de Laravel, et s'utilise par simple injection de dépendances.
