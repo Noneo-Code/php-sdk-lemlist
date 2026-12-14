@@ -1,0 +1,18 @@
+{
+    "namespace": "Noneo\\Sdk\\Lemlist",
+    "facade": "Lemlist",
+    "connector": "LemlistConnector",
+    "apiName": "lemlist",
+    "spec": "lemlist-api-v2.json",
+    "operations": "generator/operations.json",
+    "source": "src",
+    "operationNameSources": ["operationId", "summary"],
+    "pluralizeTags": false,
+    "propertyNaming": "wire",
+    "timestampPattern": null,
+    "booleanStringEnums": false,
+    "dtoSchemaSuffix": null,
+    "unwrapDataEnvelope": false,
+    "clearNullableFields": false,
+    "additionalPropertiesDescription": "champs supplémentaires, envoyés tels quels (variables personnalisées…)"
+}

@@ -1,5 +1,6 @@
 # Ce qui n'a pas à voyager dans l'archive Composer : la spec OpenAPI pèse à
-# elle seule près de 2 Mo, et le générateur est un outil de développement.
+# elle seule près de 2 Mo, et les réglages du générateur (noneo/sdk-generator)
+# comme le reste de l'outillage ne servent qu'au développement.
 /tests                 export-ignore
 /bin                   export-ignore
 /generator             export-ignore
