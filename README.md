@@ -231,10 +231,18 @@ Requêtes (`src/Requests`), ressources (`src/Resource`) et DTO (`src/Dto`) sont
 **générés** depuis `lemlist-api-v2.json` ; ne les modifiez pas à la main. Le
 reste — transport, erreurs, façade, pagination — est écrit à la main.
 
+Le générateur est celui, partagé, des SDK Noneo :
+[`noneo/sdk-generator`](https://gitlab.noneo.fr/noneo/php-packages/php-sdk-generator),
+en dépendance de dev. Ses réglages pour lemlist sont dans
+`generator/config.json` — noms PHP et noms de ressource repris tels quels de
+la spec, aucune enveloppe à retirer ; le README du générateur décrit chacun
+d'eux.
+
 ```bash
-php bin/fetch-openapi.php   # télécharge la spec publiée par lemlist
-composer generate           # régénère le code
-composer check              # tests + PHPStan + format
+php bin/fetch-openapi.php          # télécharge la spec publiée par lemlist
+composer generate                  # régénère le code (vendor/bin/sdk-generator)
+vendor/bin/sdk-generator --check   # le code versionné est-il à jour ?
+composer check                     # tests + PHPStan + format
 ```
 
 `generator/operations.json` associe chaque opération au nom de sa classe et de
@@ -258,6 +266,11 @@ composer check   # test + stan + cs
   documentés par lemlist dans les DTO.
 - `composer stan` — PHPStan niveau `max`.
 - `composer cs` — PHP-CS-Fixer (`@Symfony`), en lecture seule.
+- `composer generate` — régénère le code depuis la spec, avec
+  `noneo/sdk-generator` et les réglages de `generator/config.json`.
+  `vendor/bin/sdk-generator --check` vérifie, sans rien écrire, que le code
+  versionné est bien celui que produit la spec ; les règles du générateur
+  sont testées dans son propre dépôt.
 
 ## Dépendances
 
