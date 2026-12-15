@@ -14,7 +14,6 @@
     <source>
         <include>
             <directory>src</directory>
-            <directory>generator</directory>
         </include>
     </source>
 </phpunit>

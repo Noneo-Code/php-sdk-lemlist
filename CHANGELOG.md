@@ -20,3 +20,11 @@ versionnement suit [Semantic Versioning](https://semver.org/lang/fr/).
 - `Testing\MockLemlist`, double de test sans réseau.
 - Générateur (`composer generate`) et récupération de la spec
   (`bin/fetch-openapi.php`).
+
+### Modifié
+
+- Génération confiée au paquet partagé `noneo/sdk-generator` (dépendance de
+  dev) : le générateur embarqué (`generator/*.php`, `bin/generate.php`) est
+  retiré, ses réglages passent dans `generator/config.json`, et
+  `vendor/bin/sdk-generator --check` contrôle que le code versionné est à
+  jour. Le code généré est inchangé, à l'octet près.
